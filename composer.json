@@ -1,0 +1,14 @@
+{
+    "name": "user/avtrans",
+    "autoload": {
+        "psr-4": {
+            "User\\Avtrans\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dims"
+        }
+    ],
+    "require": {}
+}

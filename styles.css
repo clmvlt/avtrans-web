@@ -1,0 +1,544 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  font-size: 16px; /* Ensure readability on mobile */
+}
+
+/* Header Styling */
+header {
+  background-color: #242957; /* Updated to a darker main color */
+  padding: 20px 0;
+}
+
+/* Hero Section */
+.hero {
+  background: url('img/bg3.png') no-repeat center center/cover;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.cta {
+  background-color: #FF5733; /* Bright orange for CTA */
+  padding: 12px 24px;
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #ff7755;
+}
+
+/* Services Section */
+.services {
+  background-color: #F2F2F2;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 36px;
+  color: #242957; /* Main color for headings */
+  margin-bottom: 40px;
+}
+
+.service-boxes {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.service-box {
+  width: 30%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+}
+
+.service-box i {
+  font-size: 48px;
+  color: #9C0000;
+  margin-bottom: 20px;
+}
+
+.service-box h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #242957; /* Main color */
+}
+
+.service-box p {
+  font-size: 16px;
+  color: #7F8C8D;
+}
+
+/* Map Section */
+.map-section {
+  padding: 60px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+.map-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #242957; /* Main color for map section */
+}
+
+#map {
+  height: 400px;
+  width: 80%;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #1C1F3A; /* Couleur encore plus foncée pour un look chic */
+  color: #fff;
+  padding: 40px 0; /* Plus d'espace pour un effet respirant */
+  text-align: center;
+  font-family: 'Lora', serif; /* Police élégante et raffinée */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* Largeur maximale pour alignement élégant */
+  margin: 0 auto; /* Centrage du contenu */
+  padding: 0 20px;
+}
+
+.footer-left, .footer-right {
+  text-align: left;
+}
+
+.footer-left p, .footer-right p {
+  margin: 5px 0; /* Espacement subtil entre les lignes */
+  font-size: 16px; /* Taille de texte légèrement augmentée */
+}
+
+footer p {
+  margin: 0;
+  font-weight: 300; /* Légèreté pour un effet classe */
+}
+
+footer a {
+  color: #ffc107; /* Accent de couleur dorée pour un effet haut de gamme */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #fff; /* Interaction agréable lors du survol */
+}
+
+/* About Section */
+.about-section {
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+.about-section h1 {
+  font-size: 36px;
+  color: #242957;
+  margin-bottom: 20px;
+}
+
+.about-details {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.about-text {
+  width: 45%;
+  text-align: left;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  min-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease; /* Ajoute une transition fluide */
+}
+
+.about-image img:hover {
+  transform: scale(1.1); /* Agrandit l'image à 110% au survol */
+}
+
+.text-entry {
+  font-size: 18px;
+  margin-bottom: 40px;
+  max-width: 60%; /* Limite la largeur du paragraphe */
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+  padding-bottom: 20px; /* Ajoute de l'espace sous le texte */
+}
+
+/* About Text Content */
+.about-section p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Mission Section */
+.mission-section {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.mission-section h2 {
+  font-size: 36px;
+  color: #242957;
+  margin-bottom: 40px;
+}
+
+.mission-section p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.mission-details {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.mission-text {
+  width: 45%;
+  text-align: left;
+}
+
+.mission-text h2 {
+  font-size: 28px;
+  color: #242957;
+  margin-bottom: 20px;
+}
+
+.mission-text p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.mission-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Services Section */
+.services-section {
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+.services-section h1 {
+  font-size: 36px;
+  color: #242957;
+  margin-bottom: 40px;
+}
+
+.services-section p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Service Boxes */
+.service-boxes {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.service-box {
+  width: 30%;
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;    /* Aligner les éléments verticalement */
+  justify-content: space-between; /* Assurer une bonne répartition */
+  min-height: 350px;         /* Hauteur minimale pour uniformiser les boîtes */
+  align-items: center;       /* Centrer tous les éléments horizontalement */
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+}
+
+.service-box img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  max-height: 150px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.service-box h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #242957;
+  text-align: center;
+}
+
+.service-box p {
+  font-size: 16px;
+  color: #7F8C8D;
+  text-align: center;
+  flex-grow: 1;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+.contact-section h1 {
+  font-size: 36px;
+  color: #242957;
+  margin-bottom: 20px;
+}
+
+.contact-section p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.contact-details, .contact-form {
+  width: 45%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-details p {
+  margin: 5px 0; /* Reduce the margin to reduce white space */
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.contact-form input, .contact-form textarea {
+  margin-bottom: 20px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.contact-form button {
+  background-color: #FF5733;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #ff7755;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+  padding: 0;
+  width: 100%;
+}
+
+.form-footer input[type="checkbox"] {
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+.form-footer label {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Responsive Styles for Mobile */
+@media (max-width: 768px) {
+  /* Hero Section */
+  .hero {
+    height: 30vh; /* Reduce height for small screens */
+  }
+  
+  .hero h1 {
+    font-size: 28px; /* Smaller font for titles */
+  }
+  
+  .hero p {
+    font-size: 16px;
+  }
+
+  /* Services Section */
+  .service-box {
+    width: 100%; /* Full width for service boxes on mobile */
+    margin-bottom: 20px; /* More space between service boxes */
+  }
+
+  /* Map Section */
+  #map {
+    width: 100%; /* Full width map */
+    height: 300px; /* Reduced height for map */
+  }
+
+  /* About Section */
+  .about-details {
+    flex-direction: column; /* Stack content vertically */
+    align-items: center;
+  }
+
+  .about-text, .mission-text {
+    width: 100%; /* Full width text */
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 90%; /* Limit image size for mobile */
+    margin: 20px auto; /* Center image */
+  }
+
+  /* Footer */
+  .footer-content {
+    flex-direction: column; /* Stack footer content vertically */
+    text-align: center;
+  }
+  
+  .footer-left, .footer-right {
+    text-align: center;
+  }
+}
+.top-bar {
+  background-color: #f4f4f4;
+  padding: 10px 20px;
+}
+
+.top-bar img {
+  height: 80px;
+  margin-right: 20px;
+}
+
+.top-bar-right {
+  font-size: 20px;
+  font-weight: 500;
+  color: #242957;
+  text-align: center;
+}
+
+.top-bar-right p {
+  margin: 0;
+}
+
+/* Navbar link hover */
+.navbar-nav .nav-link:hover {
+  background-color: #3b4385;
+  border-radius: 5px;
+  color: white;
+}
+
+/* Override Bootstrap's default padding in mobile view */
+.navbar-nav .nav-link {
+  padding: 8px 12px;
+  color: white;
+  margin-left: 50px;
+}
+
+.navbar-toggler {
+  font-size: 1.5rem;
+}
+
+
+.navbar-custom {
+  background-color: #242957;
+}
